@@ -1,0 +1,1547 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Techfest, IIT Bombay | Asia's Largest Science & Technology Festival</title>
+    <!-- Using a common web-safe font (like Inter/Sans-serif) for professionalism -->
+    <!-- GSAP and ScrollTrigger -->
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js"></script>
+</head>
+<body>
+    <!-- Accessibility: Skip Link (focusable only when navigating by keyboard) -->
+    <a href="#main-content" class="skip-link">Skip to main content</a>
+
+    <!-- Header & Navigation (Semantic: <header>) -->
+    <header>
+        <div class="logo">Techfest.</div>
+        <!-- Hamburger Menu Button (Accessible controls) -->
+        <button id="menu-toggle" aria-controls="main-nav" aria-expanded="false" aria-label="Toggle navigation menu">
+            <span class="icon-bar"></span>
+            <span class="icon-bar"></span>
+            <span class="icon-bar"></span>
+        </button>
+        <nav id="main-nav">
+            <ul>
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#events">Events</a></li>
+                <li><a href="#workshops">Workshops</a></li>
+                <li><a href="#speakers">Speakers</a></li>
+                <!-- Nav CTA -->
+                <li><a class="cta-nav" href="#contact">GET PASSES</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main id="main-content" tabindex="-1">
+        <!-- HERO SECTION (Theme: Bold, Data-Driven) -->
+        <section id="home" class="hero fade-in hidden-animate">
+            <div class="hero-grid">
+                <div class="hero-illustration scroll-trigger-ready__worm-wrap">
+                                <!-- GSAP ScrollTrigger animated worm/path -->
+                                <svg class="worm-svg" width="180" height="180" viewBox="0 0 180 180" style="position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);pointer-events:none;z-index:3;" aria-hidden="true">
+                                    <defs>
+                                        <linearGradient id="wormGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+                                            <stop offset="0%" stop-color="var(--color-green)" />
+                                            <stop offset="50%" stop-color="var(--color-yellow)" />
+                                            <stop offset="100%" stop-color="var(--color-red)" />
+                                        </linearGradient>
+                                    </defs>
+                                    <!-- Animated worm path -->
+                                    <path class="worm-path" d="M30,90 Q90,30 150,90 T270,90" stroke="url(#wormGradient)" stroke-width="8" fill="none" stroke-linecap="round" />
+                                    <!-- Animated circle at the end of the worm -->
+                                    <circle class="worm-head" cx="30" cy="90" r="12" fill="var(--color-lightgreen)" />
+                                </svg>
+                <div class="hero-badge-float" aria-hidden="true">
+                    <svg width="110" height="44" viewBox="0 0 110 44" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <ellipse cx="55" cy="22" rx="54" ry="20" fill="var(--color-red)" stroke="var(--color-black)" stroke-width="2"/>
+                        <text x="50%" y="55%" text-anchor="middle" fill="var(--color-black)" font-size="18" font-family="'Inter',sans-serif" font-weight="bold" dy=".3em">Techfest</text>
+                    </svg>
+                </div>
+                    <!-- CSS-only illustration: Abstract evolving tech shapes using SVG and gradients -->
+                    <svg viewBox="0 0 320 320" width="100%" height="100%" aria-hidden="true" class="evolution-svg">
+                        <defs>
+                            <radialGradient id="evoGradient" cx="50%" cy="50%" r="50%">
+                                <stop offset="0%" stop-color="var(--color-yellow)" />
+                                <stop offset="100%" stop-color="var(--color-white)" />
+                            </radialGradient>
+                        </defs>
+                        <ellipse cx="160" cy="160" rx="90" ry="60" fill="var(--color-lightgreen)" class="evo-blob" />
+                        <circle cx="80" cy="80" r="30" fill="var(--color-yellow)" class="evo-pulse" />
+                        <rect x="210" y="210" width="40" height="40" rx="12" fill="var(--color-black)" opacity="0.12" class="evo-rect" />
+                        <path d="M60,260 Q160,120 260,260" stroke="var(--color-black)" stroke-width="4" fill="none" class="evo-line" />
+                    </svg>
+                </div>
+                <div class="hero-content">
+                    <h1>TECHFEST,<br>IIT BOMBAY</h1>
+                    <p class="tagline">Unveiling Tomorrow, Today. Asia's Largest Science and Technology Festival.</p>
+                    <div class="date-badge" style="display:block;text-align:center;margin-left:auto;margin-right:auto;">16th - 18th December 2025</div>
+                    <div class="hero-actions">
+                        <a href="#events" class="btn primary-btn">EXPLORE EVENTS</a>
+                        <a href="#contact" class="btn secondary-btn">GET PASSES</a>
+                    </div>
+                    <div class="stats-grid">
+                        <div class="stat-item"><span>1,75,000+</span> Footfall</div>
+                        <div class="stat-item"><span>300+</span> Events</div>
+                        <div class="stat-item"><span>2500+</span> National Colleges</div>
+                        <div class="stat-item"><span>500+</span> International Colleges</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ABOUT SECTION (Semantic: <section id="about">) -->
+        <section id="about" class="content-section fade-in hidden-animate">
+            <h2>ABOUT TECHFEST</h2>
+            <div class="about-grid">
+                <article class="about-card fade-in hidden-animate">
+                    <h3>Our Core Mission</h3>
+                    <p>Techfest was born in 1998 with the core motto of promoting science and technology and fostering genuine interest among students to solve real-life problems. We are the largest platform in Asia for youth to showcase their technical prowess.</p>
+                </article>
+                <article class="about-card fade-in hidden-animate" style="transition-delay: 0.1s;">
+                    <h3>Global Vision</h3>
+                    <p>We provide an international stage for students, academics, and industry leaders. Our events attract participants from over 2500+ Indian and 500+ international universities, ensuring a truly global exchange of ideas and innovation.</p>
+                </article>
+                <article class="about-card fade-in hidden-animate" style="transition-delay: 0.2s;">
+                    <h3>Year-Round Impact</h3>
+                    <p>Beyond the main event, Techfest drives year-round Social Initiatives (e.g., legal awareness, health drives) and the Ideate platform, connecting top innovators with corporations and government bodies for project implementation.</p>
+                </article>
+            </div>
+        </section>
+
+        <!-- EVENTS SECTION (Semantic: <section id="events">) -->
+        <section id="events" class="content-section events-section fade-in hidden-animate">
+            <h2>FLAGSHIP EVENTS</h2>
+            <div class="event-cards-grid">
+                <article class="event-card fade-in hidden-animate" tabindex="0">
+                    <h3>Competitions</h3>
+                    <p>Fierce global challenges: International Robotics Challenge (IRC), Micromouse, and the World Programming Championship.</p>
+                </article>
+                <article class="event-card fade-in hidden-animate" style="transition-delay: 0.1s;" tabindex="0">
+                    <h3>Lectures</h3>
+                    <p>Inspiring talks by global visionaries, including Nobel Laureates, astronauts, and top industry leaders like Dr. A.P.J. Abdul Kalam and Jimmy Wales.</p>
+                </article>
+                <article class="event-card fade-in hidden-animate" style="transition-delay: 0.2s;" tabindex="0">
+                    <h3>Exhibitions</h3>
+                    <p>A technological marvel featuring Humanoid Robots, Defence Technologies (DRDO, NSG), and captivating displays like 3D Projection Mapping.</p>
+                </article>
+                <article class="event-card fade-in hidden-animate" style="transition-delay: 0.3s;" tabindex="0">
+                    <h3>Technoholix</h3>
+                    <p>The spectacular night entertainment segment showcasing technological arts, synchronized drone shows, robotics performances, and laser displays.</p>
+                </article>
+            </div>
+        </section>
+
+        <!-- WORKSHOPS SECTION (Semantic: <section id="workshops">) -->
+        <section id="workshops" class="content-section fade-in hidden-animate">
+            <h2>SKILL DEVELOPMENT WORKSHOPS</h2>
+            <div class="workshop-cards-grid">
+                <div class="workshop-card fade-in hidden-animate" tabindex="0">
+                    <h4>AI & Machine Learning Immersion</h4>
+                    <p>Deep Learning, Neural Networks, and Python Frameworks for hands-on experience.</p>
+                </div>
+                <div class="workshop-card fade-in hidden-animate" style="transition-delay: 0.1s;" tabindex="0">
+                    <h4>Ethical Hacking & Cybersecurity</h4>
+                    <p>Penetration Testing, Network Security, and Digital Forensics techniques.</p>
+                </div>
+                <div class="workshop-card fade-in hidden-animate" style="transition-delay: 0.2s;" tabindex="0">
+                    <h4>Financial Modelling & Fintech</h4>
+                    <p>Valuation, Equity Analysis, and introduction to Blockchain Technology.</p>
+                </div>
+            </div>
+            <div class="center-cta fade-in hidden-animate" style="transition-delay: 0.3s;">
+                <a href="#contact" class="btn primary-btn">REGISTER FOR WORKSHOPS</a>
+            </div>
+        </section>
+        
+        <!-- SPEAKERS SECTION (Semantic: <section id="speakers">) -->
+        <section id="speakers" class="content-section speakers-section fade-in hidden-animate">
+            <h2>PAST GUEST LECTURES</h2>
+            <div class="speaker-grid">
+                <div class="speaker-card fade-in hidden-animate" tabindex="0">
+                    <div class="speaker-initials" aria-hidden="true">AK</div>
+                    <div>
+                        <h4>Dr. A.P.J. Abdul Kalam</h4>
+                        <p>Former President of India & Aerospace Scientist</p>
+                    </div>
+                </div>
+                <div class="speaker-card fade-in hidden-animate" style="transition-delay: 0.1s;" tabindex="0">
+                    <div class="speaker-initials" aria-hidden="true">AS</div>
+                    <div>
+                        <h4>Amartya Sen</h4>
+                        <p>Nobel Laureate in Economics</p>
+                    </div>
+                </div>
+                <div class="speaker-card fade-in hidden-animate" style="transition-delay: 0.2s;" tabindex="0">
+                    <div class="speaker-initials" aria-hidden="true">RS</div>
+                    <div>
+                        <h4>Rakesh Sharma</h4>
+                        <p>First Indian Citizen in Space</p>
+                    </div>
+                </div>
+                <div class="speaker-card fade-in hidden-animate" style="transition-delay: 0.3s;" tabindex="0">
+                    <div class="speaker-initials" aria-hidden="true">JW</div>
+                    <div>
+                        <h4>Jimmy Wales</h4>
+                        <p>Co-founder of Wikipedia</p>
+                    </div>
+                </div>
+            </div>
+            <div class="center-cta fade-in hidden-animate" style="transition-delay: 0.4s;">
+                <button class="btn secondary-btn" onclick="alert('This would typically link to the full archived speaker list.')">VIEW FULL LINEUP</button>
+            </div>
+        </section>
+
+        <!-- NEW: IMPACT CALLOUT SECTION -->
+        <section class="content-section impact-callout fade-in hidden-animate">
+            <h3 class="callout-quote">"The Future Belongs to Those Who Believe in the Beauty of their Dreams."</h3>
+            <p class="callout-source">— Dr. A.P.J. Abdul Kalam, Techfest Speaker</p>
+        </section>
+
+
+        <!-- CONTACT FORM SECTION (Semantic: <section id="contact">) -->
+        <section id="contact" class="content-section contact-section fade-in hidden-animate">
+            <h2>GET IN TOUCH</h2>
+            <p class="subtitle">Register for passes, partner with us, or send your general query.</p>
+            
+            <!-- Accessible Alert Banner for Validation/Submission States -->
+            <div id="form-message-banner" role="alert" aria-live="polite" class="alert-banner hidden" tabindex="-1"></div>
+            
+            <form id="contact-form" novalidate>
+                <fieldset>
+                    <!-- Field 1: Name -->
+                    <div class="form-group">
+                        <label for="full-name">Full Name:</label>
+                        <input type="text" id="full-name" name="fullName" required aria-required="true" autocomplete="name">
+                        <small class="error-message" id="error-name"></small>
+                    </div>
+
+                    <!-- Field 2: Email -->
+                    <div class="form-group">
+                        <label for="email">Email Address:</label>
+                        <input type="email" id="email" name="email" required aria-required="true" autocomplete="email">
+                        <small class="error-message" id="error-email"></small>
+                    </div>
+
+                    <!-- Field 3: Phone -->
+                    <div class="form-group">
+                        <label for="phone">Contact Number:</label>
+                        <input type="tel" id="phone" name="phone" required aria-required="true" pattern="[0-9]{10,15}" autocomplete="tel">
+                        <small class="error-message" id="error-phone"></small>
+                    </div>
+
+                    <!-- Field 4: Role (Dropdown) -->
+                    <div class="form-group">
+                        <label for="role">I am a/an:</label>
+                        <select id="role" name="role" required aria-required="true">
+                            <option value="" disabled selected>Select your role</option>
+                            <option value="student">Student</option>
+                            <option value="academic">Academic</option>
+                            <option value="industry">Industry Professional</option>
+                            <option value="media">Media/Press</option>
+                            <option value="other">Other</option>
+                        </select>
+                        <small class="error-message" id="error-role"></small>
+                    </div>
+
+                    <!-- Field 5: Message (Full Width on Desktop) -->
+                    <div class="form-group">
+                        <label for="message">Message/Query:</label>
+                        <textarea id="message" name="message" rows="5" required aria-required="true"></textarea>
+                        <small class="error-message" id="error-message"></small>
+                    </div>
+
+                    <!-- Field 6: Consent (Accessibility and Legal) -->
+                    <div class="form-group checkbox-group">
+                        <input type="checkbox" id="consent" name="consent" required aria-required="true">
+                        <label for="consent">I agree to receive communications from Techfest, IIT Bombay.</label>
+                        <small class="error-message" id="error-consent"></small>
+                    </div>
+                </fieldset>
+
+                <button type="submit" class="btn primary-btn submit-btn">SUBMIT QUERY</button>
+            </form>
+        </section>
+    </main>
+
+    <!-- FOOTER (Semantic: <footer>) -->
+    <footer>
+        <div class="footer-grid">
+            <div class="footer-branding">
+                <h3>Techfest.</h3>
+                <p>Venue: IIT Bombay Campus, Powai, Mumbai - 400076.</p>
+                <p class="patronage-text">Supported by: UNESCO, UNICEF, CEE.</p>
+            </div>
+            <div class="footer-links">
+                <h4>Quick Links</h4>
+                <ul>
+                    <li><a href="https://ca.techfest.org/" target="_blank">CA Program</a></li>
+                    <li><a href="https://techfest.org/lookback" target="_blank">Lookback (Past Editions)</a></li>
+                    <li><a href="#">Privacy Policy</a></li>
+                    <li><a href="#">Terms & Conditions</a></li>
+                </ul>
+            </div>
+            <div class="footer-contact">
+                <h4>Connect With Us</h4>
+                <p>Email: <a href="mailto:info@techfest.org">info@techfest.org</a></p>
+                <div class="social-icons">
+                    <!-- Standard SVG Icons for Social Media -->
+                    <a href="#" aria-label="Facebook"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0c-6.627 0-12 5.373-12 12s5.373 12 12 12 12-5.373 12-12-5.373-12-12-12zm-2 16h-3v-8h3v8zm-2.992-12.285c-.832 0-1.508.675-1.508 1.507 0 .832.676 1.508 1.508 1.508.831 0 1.507-.676 1.507-1.508 0-.832-.676-1.507-1.507-1.507zm12.992 12.285h-3v-4.639c0-1.638-.823-2.009-1.579-2.009-.769 0-1.222.569-1.222 1.956v4.692h-3v-8h3v1.393c.571-.861 1.839-1.393 2.924-1.393 2.016 0 3.077 1.258 3.077 3.963v4.037z"/></svg></a>
+                    <a href="#" aria-label="Instagram"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.163c3.204 0 3.584.016 4.852.072 4.027.196 5.286 1.918 6.002 4.144.717 2.226.54 4.56-.251 6.587-.791 2.028-2.316 3.653-4.343 4.344-2.027.691-4.361.514-6.587-.277-2.226-.791-3.653-2.316-4.344-4.343-.691-2.027-.514-4.361.277-6.587.791-2.226 2.316-3.653 4.343-4.344 1.268-.431 2.388-.501 4.852-.501zm-5.733 1.109c-2.43 0-2.618.016-3.791.069-3.41 0-5.748 1.493-6.666 4.394-.918 2.901-.73 6.096.388 9.244 1.118 3.148 3.456 4.908 6.866 4.908 2.43 0 2.618-.016 3.791-.069 3.41 0 5.748-1.493 6.666-4.394.918-2.901.73-6.096-.388-9.244-1.118-3.148-3.456-4.908-6.866-4.908zm5.733 1.898c-3.111 0-5.636 2.525-5.636 5.636s2.525 5.636 5.636 5.636 5.636-2.525 5.636-5.636-2.525-5.636-5.636-5.636zm0 1.898c2.091 0 3.793 1.702 3.793 3.793s-1.702 3.793-3.793 3.793-3.793-1.702-3.793-3.793 1.702-3.793 3.793-3.793zm6.307-5.071c-.722 0-1.307.585-1.307 1.307s.585 1.307 1.307 1.307 1.307-.585 1.307-1.307-.585-1.307-1.307-1.307z"/></svg></a>
+                    <a href="#" aria-label="X (Twitter)"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="currentColor"><path d="M24 4.557c-.883.392-1.832.656-2.828.775 1.017-.609 1.795-1.574 2.163-2.722-.951.565-2.003.974-3.127 1.195-.897-.957-2.178-1.556-3.593-1.556-3.59 0-6.49 2.9-6.49 6.49 0 .524.06.829.172 1.196-5.402-.27-10.16-2.844-13.355-6.79-1.25.965-2.015 2.227-2.015 3.658 0 2.522 1.35 4.733 3.39 6.037-.665-.019-1.291-.202-1.83-.505.001.031.001.063.001.095 0 3.141 2.221 5.753 5.174 6.345-.544.148-1.118.225-1.708.225-.417 0-.825-.04-1.22-.116.827 2.56 3.2 4.433 6.075 4.484-2.203 1.731-4.99 2.766-8.014 2.766-.52 0-1.029-.029-1.529-.092 3.016 1.94 6.587 3.067 10.428 3.067 12.552 0 19.492-10.437 19.492-19.492 0-.297-.007-.591-.019-.884.801-.577 1.492-1.295 2.049-2.072z"/></svg></a>
+                    <a href="#" aria-label="LinkedIn"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="currentColor"><path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.529-4 0v5.604h-3v-11h3v1.765c1.398-2.583 7-2.793 7 2.376v6.859z"/></svg></a>
+                </div>
+            </div>
+            <div class="footer-legal">
+                <p>&copy; 2025 Techfest, IIT Bombay. All Rights Reserved. </p>
+                <p class="small-text">Techfest is a Non-Profit Student Organization under the patronage of IIT Bombay.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+    // --- JAVASCRIPT FOR ACCESSIBILITY, NAVIGATION, AND VALIDATION (Vanilla JS Only) ---
+
+    const menuToggle = document.getElementById('menu-toggle');
+    const mainNav = document.getElementById('main-nav');
+    const navLinks = document.querySelectorAll('#main-nav a');
+    const contactForm = document.getElementById('contact-form');
+    const formBanner = document.getElementById('form-message-banner');
+    const mainContent = document.getElementById('main-content');
+
+    // 1. Mobile Navigation Toggle (Accessibility Focus)
+    menuToggle.addEventListener('click', () => {
+        const isExpanded = menuToggle.getAttribute('aria-expanded') === 'true' || false;
+        menuToggle.setAttribute('aria-expanded', !isExpanded);
+        mainNav.classList.toggle('open');
+        document.body.classList.toggle('no-scroll'); // Prevent scrolling behind open menu
+    });
+
+    // Close menu when a link is clicked (smooth scrolling)
+    navLinks.forEach(link => {
+        link.addEventListener('click', (e) => {
+            const href = link.getAttribute('href');
+            if (href.startsWith('#')) {
+                e.preventDefault();
+                const targetId = href.substring(1);
+                const targetElement = document.getElementById(targetId);
+
+                if (targetElement) {
+                    // Smooth scroll to target
+                    targetElement.scrollIntoView({ behavior: 'smooth' });
+
+                    // Close mobile menu after navigation
+                    if (mainNav.classList.contains('open')) {
+                        menuToggle.click(); // Re-use the click handler
+                    }
+
+                    // For better accessibility, focus the target section after scrolling
+                    setTimeout(() => {
+                        targetElement.focus();
+                    }, 500); 
+                }
+            }
+        });
+    });
+    
+    // Smooth scrolling for the skip link as well
+    document.querySelector('.skip-link').addEventListener('click', function(e) {
+        e.preventDefault();
+        mainContent.scrollIntoView({ behavior: 'smooth' });
+        mainContent.focus(); // Focus main content
+    });
+
+
+    // 2. Form Validation & Submission Logic
+
+    const formFields = [
+        { id: 'full-name', errorId: 'error-name', label: 'Full Name', required: true, validate: (value) => value.length >= 3, error: 'Please enter your full name (at least 3 characters).' },
+        { id: 'email', errorId: 'error-email', label: 'Email Address', required: true, validate: (value) => /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(value), error: 'Please enter a valid email address (e.g., user@domain.com).' },
+        { id: 'phone', errorId: 'error-phone', label: 'Contact Number', required: true, validate: (value) => /^\d{10,15}$/.test(value.replace(/\D/g, '')), error: 'Please enter a valid 10-15 digit contact number.' },
+        { id: 'role', errorId: 'error-role', label: 'Role', required: true, validate: (value) => value !== '', error: 'Please select your role.' },
+        { id: 'message', errorId: 'error-message', label: 'Message/Query', required: true, validate: (value) => value.length >= 10, error: 'Please enter a message of at least 10 characters.' },
+        { id: 'consent', errorId: 'error-consent', label: 'Consent', required: true, type: 'checkbox', validate: (checked) => checked, error: 'You must agree to receive communications.' }
+    ];
+
+    function validateField(fieldConfig, inputElement) {
+        let value = fieldConfig.type === 'checkbox' ? inputElement.checked : inputElement.value.trim();
+        // Prefer explicit errorId mapping to avoid selector mismatches
+        let errorElement = document.getElementById(fieldConfig.errorId || `error-${fieldConfig.id}`);
+        
+        let isValid = true;
+        let errorMessage = '';
+
+        if (fieldConfig.required && (fieldConfig.type === 'checkbox' ? !value : value === '')) {
+            isValid = false;
+            errorMessage = 'This field is required.';
+        } else if (fieldConfig.validate && !fieldConfig.validate(value)) {
+            isValid = false;
+            errorMessage = fieldConfig.error;
+        }
+
+        if (!isValid) {
+            inputElement.classList.add('error');
+            if (errorElement) errorElement.textContent = errorMessage;
+            inputElement.setAttribute('aria-invalid', 'true');
+        } else {
+            inputElement.classList.remove('error');
+            if (errorElement) errorElement.textContent = '';
+            inputElement.removeAttribute('aria-invalid');
+        }
+        return isValid;
+    }
+
+    function showBanner(message, type = 'success') {
+        formBanner.textContent = message;
+        formBanner.className = `alert-banner ${type}`;
+        formBanner.classList.remove('hidden');
+        formBanner.focus(); // Focus the banner for screen reader announcement
+        // Ensure scroll to top of form to see the banner
+        formBanner.scrollIntoView({ behavior: 'smooth', block: 'start' });
+    }
+
+    function hideBanner() {
+        formBanner.classList.add('hidden');
+    }
+
+    // Attach real-time validation listeners
+    formFields.forEach(fieldConfig => {
+        const inputElement = document.getElementById(fieldConfig.id);
+        if (inputElement) {
+            // Validate on blur for most fields
+            inputElement.addEventListener('blur', () => validateField(fieldConfig, inputElement));
+            
+            // Validate on change for dropdown and checkbox
+            if (fieldConfig.type === 'checkbox' || fieldConfig.id === 'role') {
+                inputElement.addEventListener('change', () => validateField(fieldConfig, inputElement));
+            }
+        }
+    });
+
+    // Form Submission Handler
+    contactForm.addEventListener('submit', function(e) {
+        e.preventDefault();
+        hideBanner();
+
+        let formIsValid = true;
+        let firstInvalidField = null;
+
+        // Run all validations
+        formFields.forEach(fieldConfig => {
+            const inputElement = document.getElementById(fieldConfig.id);
+            if (inputElement && !validateField(fieldConfig, inputElement)) {
+                formIsValid = false;
+                if (!firstInvalidField) {
+                    firstInvalidField = inputElement;
+                }
+            }
+        });
+
+        if (!formIsValid) {
+            // Focus on the first invalid field
+            if (firstInvalidField) {
+                firstInvalidField.focus();
+            }
+            showBanner("Please fix the errors indicated above before submitting.", "error");
+            return;
+        }
+
+        // If validation passes, proceed with mocked submission
+        const submitButton = contactForm.querySelector('.submit-btn');
+        submitButton.textContent = 'Sending...';
+        submitButton.disabled = true;
+
+        // Mock API call (simulates network delay to a fake JSON endpoint)
+        setTimeout(() => {
+            const isSuccess = Math.random() < 0.9; // 90% success rate mock
+
+            if (isSuccess) {
+                showBanner("Thank you! Your query has been successfully submitted. A team member will contact you soon.", "success");
+                contactForm.reset();
+            } else {
+                showBanner("Submission failed. Please try again later or email us at info@techfest.org.", "error");
+            }
+
+            submitButton.textContent = 'SUBMIT QUERY';
+            submitButton.disabled = false;
+
+        }, 1500); // 1.5 second delay
+    });
+    
+    // 3. Intersection Observer for Scroll Animations
+
+    const observerOptions = {
+        root: null,
+        rootMargin: '0px',
+        threshold: 0.1 
+    };
+
+    const observer = new IntersectionObserver((entries, observer) => {
+        entries.forEach(entry => {
+            if (entry.isIntersecting) {
+                entry.target.classList.add('visible-animate');
+                observer.unobserve(entry.target); // Stop observing once visible
+            }
+        });
+    }, observerOptions);
+
+    // Apply observer to all elements with the initial hidden class
+    document.querySelectorAll('.fade-in').forEach(element => {
+        observer.observe(element);
+    });
+
+    // --- Crazy Scroll Animation ---
+    (function crazyScrollAnim() {
+        const hero = document.querySelector('.hero');
+        const illo = document.querySelector('.hero-illustration');
+        if (!hero || !illo) return;
+        window.addEventListener('scroll', () => {
+            const rect = hero.getBoundingClientRect();
+            const winH = window.innerHeight || document.documentElement.clientHeight;
+            // Only animate if hero is in viewport
+            if (rect.bottom > 0 && rect.top < winH) {
+                // Progress: 0 (top in view) to 1 (bottom out of view)
+                const progress = Math.min(1, Math.max(0, 1 - rect.top / winH));
+                // Rotate -30deg to +30deg, scale 1 to 1.25
+                const rot = -30 + progress * 60;
+                const scale = 1 + progress * 0.25;
+                illo.classList.add('crazy-anim');
+                illo.style.transform = `rotate(${rot}deg) scale(${scale})`;
+                // Pulse background
+                hero.classList.add('crazy-bg');
+                hero.style.background = `linear-gradient(135deg, var(--color-accent-yellow) ${progress*100}%, var(--color-white) 100%)`;
+            } else {
+                illo.classList.remove('crazy-anim');
+                illo.style.transform = '';
+                hero.classList.remove('crazy-bg');
+                hero.style.background = '';
+            }
+        });
+    })();
+
+    </script>
+
+    <style>
+    /* GSAP ScrollTrigger worm animation styles */
+    .worm-svg { pointer-events: none; }
+    .worm-path { 
+        stroke-dasharray: 400;
+        stroke-dashoffset: 400;
+    }
+    .worm-head {
+        opacity: 0;
+    }
+
+        /* Floating Techfest badge above hero illustration */
+        .hero-badge-float {
+            position: absolute;
+            left: 50%;
+            top: -38px;
+            transform: translateX(-50%);
+            z-index: 2;
+            animation: badgeFloat 2.8s ease-in-out infinite;
+            pointer-events: none;
+        }
+        @keyframes badgeFloat {
+            0%, 100% { transform: translateX(-50%) translateY(0); }
+            50% { transform: translateX(-50%) translateY(-18px) scale(1.06); }
+        }
+        .hero-illustration { position: relative; }
+        /* --- Crazy Scroll Animation --- */
+        .hero.crazy-bg {
+            background: linear-gradient(135deg, var(--color-accent-yellow) 0%, var(--color-white) 100%);
+            transition: background 0.4s cubic-bezier(.68,-0.55,.27,1.55);
+        }
+        .hero-illustration.crazy-anim {
+            transition: transform 0.3s cubic-bezier(.68,-0.55,.27,1.55);
+        }
+        
+        /* --- 0. BASE STYLES AND VARIABLES (MOBILE-FIRST) --- */
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;900&display=swap');
+        
+        :root {
+            --color-green: #2ecc40;
+            --color-yellow: #FFEB3B;
+            --color-red: #FF1744;
+            --color-light-green: #B9F6CA;
+            --color-primary-blue: #fbbe22; /* Deep Techfest Blue */
+            --color-accent-orange: #ff5722; /* Vibrant Orange/Energy */
+            --color-light-bg: #121416;
+            --color-dark-text: #7fc97f;
+            --color-white: #000000;
+            --color-error: #e74c3c;
+            --color-success: #27ae60;
+            --font-main: 'Inter', sans-serif;
+            --shadow-soft: 0 4px 10px rgba(0, 0, 0, 0.08);
+            --shadow-heavy: 0 8px 25px rgba(0, 0, 0, 0.15);
+        }
+
+        /* Basic Reset and Typography */
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        html {
+            scroll-behavior: smooth;
+            font-size: 16px;
+        }
+
+        body {
+            font-family: var(--font-main);
+            color: var(--color-dark-text);
+            line-height: 1.6;
+            background-color: var(--color-light-bg);
+            transition: all 0.3s ease;
+            
+            /* Subtle Background Pattern for professionalism */
+            background-image: radial-gradient(var(--color-primary-blue) 0.5px, transparent 0.5px);
+            background-size: 15px 15px;
+            background-repeat: repeat;
+            opacity: 0.98; /* Ensures color blend */
+        }
+        
+        /* Prevent scroll behind open menu on mobile */
+        body.no-scroll {
+            overflow: hidden;
+        }
+        
+        /* Main content to ensure keyboard focus works correctly */
+        main:focus {
+            outline: none; 
+        }
+
+        /* --- ACCESSIBILITY & FOCUS --- */
+        .skip-link {
+            position: absolute;
+            top: -40px;
+            left: 0;
+            background: var(--color-accent-orange);
+            color: var(--color-white);
+            padding: 8px 12px;
+            z-index: 1000;
+            font-weight: bold;
+            text-decoration: none;
+            border-radius: 0 0 8px 0;
+        }
+
+        .skip-link:focus {
+            top: 0;
+        }
+
+        a:focus, button:focus, input:focus, select:focus, textarea:focus, .event-card:focus, .workshop-card:focus, .speaker-card:focus, .about-card:focus {
+            outline: 3px solid var(--color-accent-orange);
+            outline-offset: 3px;
+            border-radius: 8px;
+        }
+        
+        /* --- SCROLL ANIMATION CLASSES (Intersection Observer) --- */
+        .fade-in {
+            transition: opacity 0.6s ease-out, transform 0.6s ease-out;
+            will-change: opacity, transform;
+        }
+        
+        .hidden-animate {
+            opacity: 0;
+            transform: translateY(20px);
+        }
+        
+        .visible-animate {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+
+        /* --- 1. HEADER AND NAVIGATION --- */
+        header {
+            background-color: var(--color-white);
+            padding: 1rem 1rem;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+            position: sticky;
+            top: 0;
+            z-index: 50;
+        }
+
+        .logo {
+            font-family: 'Inter', sans-serif;
+            font-size: 1.5rem;
+            font-weight: 900;
+            color: var(--color-primary-blue);
+            cursor: pointer;
+            transition: transform 0.3s ease;
+        }
+        
+        .logo:hover {
+            transform: rotate(-2deg) scale(1.05); /* Subtle Animation */
+        }
+
+        /* Mobile Menu Toggle (Hamburger) */
+        #menu-toggle {
+            background: none;
+            border: none;
+            cursor: pointer;
+            padding: 0.5rem;
+            display: flex;
+            flex-direction: column;
+            gap: 5px;
+            z-index: 60;
+        }
+
+        .icon-bar {
+            display: block;
+            width: 25px;
+            height: 3px;
+            background-color: var(--color-primary-blue);
+            border-radius: 2px;
+            transition: all 0.3s ease;
+        }
+
+        /* Navigation List (Hidden by default on mobile) */
+        #main-nav {
+            position: fixed;
+            top: 0;
+            right: 0;
+            width: min(70vw, 300px);
+            height: 100%;
+            background-color: var(--color-primary-blue);
+            transform: translateX(100%);
+            transition: transform 0.4s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+            padding-top: 5rem;
+            z-index: 55;
+            box-shadow: -4px 0 10px rgba(0, 0, 0, 0.4);
+        }
+
+        #main-nav.open {
+            transform: translateX(0);
+        }
+
+        #main-nav ul {
+            list-style: none;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+
+        #main-nav a {
+            display: block;
+            padding: 1rem 1.5rem;
+            text-decoration: none;
+            color: var(--color-white);
+            font-size: 1.2rem;
+            font-weight: 500;
+            transition: background-color 0.2s;
+            border-radius: 8px;
+            margin: 0.5rem 0;
+            text-align: center;
+        }
+        
+        #main-nav a:hover, #main-nav a:focus {
+            background-color: rgba(255, 255, 255, 0.15);
+        }
+
+        .cta-nav {
+            background-color: var(--color-accent-orange) !important;
+            font-weight: 700 !important;
+            margin-top: 1rem !important;
+        }
+
+        /* --- 2. BUTTONS & UTILITIES --- */
+        .btn {
+            display: inline-block;
+            padding: 0.8rem 1.5rem;
+            margin: 0.5rem 0;
+            text-decoration: none;
+            font-weight: 700;
+            border-radius: 8px;
+            border: 2px solid transparent;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            text-align: center;
+            min-width: 150px; 
+        }
+
+        .primary-btn {
+            background-color: var(--color-accent-orange);
+            color: var(--color-white);
+            border-color: var(--color-accent-orange);
+            box-shadow: 0 4px 15px rgba(255, 87, 34, 0.3);
+        }
+
+        .primary-btn:hover {
+            background-color: #e74c3c; 
+            box-shadow: 0 6px 20px rgba(255, 87, 34, 0.5);
+            transform: translateY(-2px);
+        }
+
+        .secondary-btn {
+            background-color: transparent;
+            color: var(--color-primary-blue);
+            border-color: var(--color-primary-blue);
+        }
+
+        .secondary-btn:hover {
+            background-color: rgba(0, 86, 179, 0.1);
+            color: var(--color-primary-blue);
+            box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+            transform: translateY(-2px);
+        }
+        
+        .center-cta {
+            text-align: center;
+            margin-top: 2.5rem;
+        }
+
+        /* --- 3. SECTION LAYOUTS --- */
+        .content-section {
+            padding: 3.5rem 1rem;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+        
+        h1 {
+            font-size: 2.8rem;
+            color: var(--color-primary-blue);
+            margin-bottom: 0.5rem;
+            line-height: 1.1;
+            font-weight: 900;
+            text-shadow: 2px 2px 5px rgba(0, 0, 0, 0.1); /* Subtle text shadow */
+        }
+
+        h2 {
+            font-size: 2.2rem;
+            text-align: center;
+            margin-bottom: 3rem;
+            color: var(--color-dark-text);
+            position: relative;
+            font-weight: 900;
+        }
+
+        h2::after {
+            content: '';
+            position: absolute;
+            bottom: -15px;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 80px;
+            height: 4px;
+            background-color: var(--color-accent-orange);
+            border-radius: 2px;
+        }
+
+        /* HERO Section Styling */
+        .hero {
+            background: linear-gradient(135deg, var(--color-white) 0%, var(--color-light-bg) 100%);
+            padding: 3rem 1rem 2rem;
+            position: relative;
+            overflow: hidden;
+            border-bottom: 8px solid var(--color-primary-blue);
+        }
+        .hero-grid {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 2.5rem;
+            align-items: center;
+        }
+        .hero-illustration {
+            width: 100%;
+            max-width: 400px;
+            margin: 0 auto 2rem auto;
+            aspect-ratio: 1 / 1;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+        .evolution-svg {
+            width: 100%;
+            height: auto;
+            display: block;
+        }
+        /* Animation for blob and pulse */
+        @keyframes evoBlobFloat {
+            0%, 100% { transform: translateY(0) scale(1); }
+            50% { transform: translateY(-12px) scale(1.04); }
+        }
+        @keyframes evoPulse {
+            0%, 100% { r: 30; opacity: 1; }
+            50% { r: 36; opacity: 0.7; }
+        }
+        .evo-blob {
+            animation: evoBlobFloat 3s ease-in-out infinite;
+            transform-origin: 50% 50%;
+        }
+        .evo-pulse {
+            animation: evoPulse 2.5s ease-in-out infinite;
+        }
+        .evo-rect {
+            animation: evoBlobFloat 4s 0.5s ease-in-out infinite;
+        }
+        .evo-line {
+            stroke-dasharray: 320;
+            stroke-dashoffset: 320;
+            animation: evoLineDraw 2.5s linear forwards;
+        }
+        @keyframes evoLineDraw {
+            to { stroke-dashoffset: 0; }
+        }
+        /* Responsive grid for hero */
+        @media (min-width: 700px) {
+            .hero-grid {
+                grid-template-columns: 1fr 1fr;
+                gap: 2rem;
+            }
+            .hero-illustration {
+                margin: 0 0 0 rem;
+                max-width: 420px;
+            }
+            .hero-content {
+                margin: 0 0.5rem 0 0;
+            }
+        }
+
+        .tagline {
+            font-size: 1.2rem;
+            font-weight: 600;
+            color: #555;
+            margin-bottom: 1.5rem;
+        }
+        
+        .date-badge {
+            display: inline-block;
+            background-color: var(--color-accent-orange);
+            color: var(--color-white);
+            padding: 0.7rem 1.4rem;
+            font-weight: 700;
+            border-radius: 50px;
+            margin-bottom: 2rem;
+            box-shadow: 0 4px 10px rgba(255, 87, 34, 0.5);
+            letter-spacing: 1px;
+            text-transform: uppercase;
+        }
+        
+        .hero-actions {
+            display: flex;
+            flex-direction: column;
+            gap: 1rem;
+            align-items: center;
+            margin-bottom: 2rem;
+        }
+
+        /* Stats Grid */
+        .stats-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 1rem;
+            padding-top: 1.5rem;
+            border-top: 1px solid #ddd;
+        }
+        
+        .stat-item {
+            background-color: var(--color-white);
+            padding: 1.5rem 1rem;
+            border-radius: 12px;
+            box-shadow: var(--shadow-soft);
+            font-size: 0.9rem;
+            font-weight: 500;
+            text-align: center;
+        }
+        
+        .stat-item span {
+            display: block;
+            font-size: 1.8rem;
+            font-weight: 900;
+            color: var(--color-primary-blue);
+            margin-bottom: 0.2rem;
+            white-space: nowrap; /* prevent large numbers from wrapping */
+        }
+
+
+        /* About Section */
+        .about-grid article {
+            background-color: var(--color-white);
+            padding: 2rem;
+            margin-bottom: 1.5rem;
+            border-radius: 12px;
+            box-shadow: var(--shadow-heavy);
+            border-left: 6px solid var(--color-primary-blue);
+            transition: all 0.3s ease;
+        }
+        
+        .about-grid article:hover {
+            border-left: 6px solid var(--color-accent-orange);
+        }
+
+        .about-grid h3 {
+            color: var(--color-accent-orange);
+            margin-bottom: 0.75rem;
+            font-size: 1.4rem;
+            font-weight: 700;
+        }
+
+
+        /* Events Section */
+        .events-section {
+            background-color: var(--color-primary-blue);
+            color: var(--color-white);
+            padding-bottom: 5rem;
+        }
+
+        .events-section h2 {
+            color: var(--color-white);
+        }
+        
+        .events-section h2::after {
+            background-color: var(--color-accent-orange);
+        }
+
+        .event-cards-grid {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 1.5rem;
+        }
+
+        .event-card {
+            background-color: rgba(255, 255, 255, 0.98);
+            color: var(--color-dark-text);
+            padding: 1.8rem;
+            border-radius: 12px;
+            box-shadow: 0 6px 20px rgba(0, 0, 0, 0.3);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+            cursor: pointer;
+        }
+
+        .event-card:hover, .event-card:focus {
+            transform: translateY(-10px);
+            box-shadow: 0 15px 30px rgba(0, 0, 0, 0.4);
+            outline: none;
+        }
+
+        .event-icon {
+            font-size: 3rem;
+            margin-bottom: 0.5rem;
+            color: var(--color-accent-orange);
+        }
+
+        .event-card h3 {
+            color: var(--color-primary-blue);
+            margin-bottom: 0.5rem;
+            font-size: 1.6rem;
+            font-weight: 800;
+        }
+        
+        .event-card p {
+            font-size: 1rem;
+        }
+
+
+        /* Workshops Section */
+        .workshop-cards-grid {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 1.5rem;
+        }
+
+        .workshop-card {
+            background: var(--color-white);
+            padding: 2rem;
+            border-radius: 12px;
+            box-shadow: var(--shadow-soft);
+            border-top: 6px solid var(--color-accent-orange);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+            cursor: pointer;
+        }
+        
+        .workshop-card:hover, .workshop-card:focus {
+            transform: scale(1.02);
+            box-shadow: var(--shadow-heavy);
+            outline: none;
+        }
+
+        .workshop-card h4 {
+            color: var(--color-primary-blue);
+            margin-bottom: 0.3rem;
+            font-size: 1.3rem;
+            font-weight: 700;
+        }
+
+        .card-icon {
+            font-size: 2rem;
+            margin-bottom: 1rem;
+            color: var(--color-accent-orange);
+        }
+
+
+        /* Speakers Section */
+        .speakers-section {
+            background-color: var(--color-light-bg);
+            border-top: 1px solid #ddd;
+        }
+        .speaker-grid {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 1.5rem;
+        }
+
+        .speaker-card {
+            background-color: var(--color-white);
+            padding: 1.2rem;
+            border-radius: 10px;
+            display: flex;
+            align-items: center;
+            box-shadow: var(--shadow-soft);
+            transition: box-shadow 0.2s, transform 0.2s;
+            cursor: pointer;
+        }
+        
+        .speaker-card:hover, .speaker-card:focus {
+            box-shadow: 0 6px 15px rgba(0, 0, 0, 0.2);
+            transform: translateY(-3px);
+            outline: none;
+        }
+
+        .speaker-initials {
+            width: 55px;
+            height: 55px;
+            line-height: 55px;
+            text-align: center;
+            background-color: var(--color-primary-blue);
+            color: var(--color-white);
+            border-radius: 50%;
+            font-weight: 800;
+            font-size: 1.2rem;
+            margin-right: 1.2rem;
+            flex-shrink: 0;
+            box-shadow: 0 2px 5px rgba(0, 0, 0, 0.2);
+        }
+
+        .speaker-card h4 {
+            font-size: 1.2rem;
+            font-weight: 700;
+            color: var(--color-dark-text);
+            margin: 0;
+        }
+
+        .speaker-card p {
+            font-size: 0.9rem;
+            color: #777;
+            margin: 0;
+        }
+        
+        /* Impact Callout Section */
+        .impact-callout {
+            background-color: var(--color-primary-blue);
+            color: var(--color-white);
+            text-align: center;
+            padding: 4rem 1rem;
+            border-radius: 0;
+            box-shadow: inset 0 0 15px rgba(0, 0, 0, 0.3);
+        }
+        
+        .callout-quote {
+            font-size: 1.5rem;
+            font-weight: 600;
+            font-style: italic;
+            line-height: 1.4;
+            margin-bottom: 1.5rem;
+            color: var(--color-white);
+        }
+        
+        .callout-source {
+            font-size: 1rem;
+            opacity: 0.8;
+            font-weight: 500;
+        }
+
+
+        /* --- 4. CONTACT FORM --- */
+        .contact-section {
+            background-color: var(--color-white);
+            border-top: 8px solid var(--color-accent-orange);
+            border-radius: 12px;
+            box-shadow: 0 10px 40px rgba(0, 0, 0, 0.15);
+            margin-bottom: 2rem;
+        }
+
+        .subtitle {
+            text-align: center;
+            margin-bottom: 2rem;
+            color: #555;
+            font-style: italic;
+            font-size: 1rem;
+        }
+
+        #contact-form fieldset {
+            border: none;
+            padding: 0;
+            margin: 0;
+        }
+
+        .form-group {
+            margin-bottom: 1.5rem;
+        }
+
+        .form-group label {
+            display: block;
+            margin-bottom: 0.5rem;
+            font-weight: 600;
+            color: var(--color-dark-text);
+            font-size: 1rem;
+        }
+
+        .form-group input:not([type="checkbox"]), .form-group select, .form-group textarea {
+            width: 100%;
+            padding: 0.9rem;
+            border: 1px solid #ccc;
+            border-radius: 8px;
+            font-family: inherit;
+            font-size: 1rem;
+            transition: border-color 0.3s, box-shadow 0.3s;
+        }
+
+        .form-group input:focus, .form-group select:focus, .form-group textarea:focus {
+            border-color: var(--color-primary-blue);
+            box-shadow: 0 0 0 4px rgba(0, 86, 179, 0.2);
+            outline: none;
+        }
+
+        .form-group input.error, .form-group select.error, .form-group textarea.error {
+            border-color: var(--color-error) !important;
+            box-shadow: 0 0 0 4px rgba(231, 76, 60, 0.2);
+        }
+
+        .error-message {
+            color: var(--color-error);
+            font-size: 0.85rem;
+            display: block;
+            margin-top: 0.25rem;
+            font-weight: 500;
+        }
+
+        /* Checkbox Group Styling */
+        .checkbox-group {
+            display: flex;
+            align-items: flex-start;
+        }
+
+        .checkbox-group input[type="checkbox"] {
+            margin-right: 10px;
+            margin-top: 4px;
+            width: 20px;
+            height: 20px;
+            flex-shrink: 0;
+            accent-color: var(--color-primary-blue);
+        }
+
+        .checkbox-group label {
+            margin: 0;
+            font-weight: 400;
+            display: inline; 
+            font-size: 0.95rem;
+            cursor: pointer;
+        }
+
+        /* Validation Alert Banner */
+        .alert-banner {
+            padding: 1.2rem;
+            margin-bottom: 1.5rem;
+            border-radius: 8px;
+            font-weight: 700;
+            text-align: center;
+            transition: opacity 0.3s;
+        }
+        
+        .alert-banner:focus {
+            outline: none;
+        }
+
+        .alert-banner.hidden {
+            display: none;
+        }
+
+        .alert-banner.success {
+            background-color: #e8f5e9;
+            color: var(--color-success);
+            border: 1px solid var(--color-success);
+        }
+
+        .alert-banner.error {
+            background-color: #fcebeb;
+            color: var(--color-error);
+            border: 1px solid var(--color-error);
+        }
+
+
+        /* --- 5. FOOTER --- */
+        footer {
+            background-color: var(--color-primary-blue);
+            color: var(--color-white);
+            padding: 3rem 1rem 1.5rem;
+        }
+
+        .footer-grid {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 2.5rem;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .footer-branding h3 {
+            font-size: 1.8rem;
+            font-weight: 900;
+            margin-bottom: 0.75rem;
+            color: var(--color-accent-orange);
+        }
+
+        .footer-branding p, .footer-legal p {
+            font-size: 0.95rem;
+            margin: 0.4rem 0;
+            opacity: 0.9;
+        }
+        
+        .patronage-text {
+            font-weight: 600;
+            margin-top: 1rem;
+        }
+
+        .footer-links h4, .footer-contact h4 {
+            font-size: 1.3rem;
+            margin-bottom: 1rem;
+            position: relative;
+            padding-bottom: 5px;
+            font-weight: 700;
+        }
+        
+        .footer-links h4::after, .footer-contact h4::after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            width: 40px;
+            height: 2px;
+            background-color: var(--color-accent-orange);
+        }
+
+        .footer-links ul {
+            list-style: none;
+        }
+
+        .footer-links a, .footer-contact a {
+            color: var(--color-white);
+            text-decoration: none;
+            display: block;
+            margin-bottom: 0.5rem;
+            font-size: 0.95rem;
+            opacity: 0.8;
+            transition: opacity 0.2s;
+        }
+        
+        .social-icons a {
+            margin-right: 1.5rem;
+            color: var(--color-white);
+            transition: color 0.3s;
+        }
+        
+
+        /* --- 6. MEDIA QUERIES (TABLET & DESKTOP) --- */
+
+        /* Tablet View (md: 600px and up) */
+        @media (min-width: 600px) {
+            .hero-actions {
+                flex-direction: row;
+                justify-content: center;
+                gap: 2rem;
+            }
+
+            .stats-grid {
+                grid-template-columns: repeat(4, 1fr);
+                padding: 1.5rem 0;
+            }
+            
+            .stat-item span {
+                font-size: 2rem;
+            }
+
+            .event-cards-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+
+            .workshop-cards-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+
+            .speaker-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+            
+            .callout-quote {
+                font-size: 1.8rem;
+            }
+        }
+
+        /* Desktop View (lg: 1024px and up) */
+        @media (min-width: 1024px) {
+            header {
+                padding: 1rem 3rem;
+            }
+            
+            h2 {
+                font-size: 2.5rem;
+            }
+
+            /* Desktop Navigation */
+            #menu-toggle {
+                display: none; 
+            }
+
+            #main-nav {
+                position: static;
+                transform: translateX(0);
+                width: auto;
+                height: auto;
+                background-color: transparent;
+                padding-top: 0;
+                box-shadow: none;
+            }
+
+            #main-nav ul {
+                flex-direction: row;
+                gap: 1.5rem;
+            }
+
+            #main-nav a {
+                padding: 0.5rem 1rem;
+                color: var(--color-dark-text);
+                font-size: 1rem;
+                margin: 0;
+            }
+            
+            .cta-nav {
+                margin-left: 1rem !important; 
+            }
+
+
+            .hero {
+                padding: 8rem 1rem 5rem;
+            }
+
+            h1 {
+                font-size: 5rem;
+            }
+
+            .content-section {
+                padding: 6rem 2rem;
+            }
+
+            .about-grid {
+                display: grid;
+                grid-template-columns: repeat(3, 1fr);
+                gap: 2rem;
+            }
+            
+            .about-grid article {
+                margin-bottom: 0;
+            }
+
+            .event-cards-grid {
+                grid-template-columns: repeat(4, 1fr);
+            }
+
+            .workshop-cards-grid {
+                grid-template-columns: repeat(3, 1fr);
+            }
+            
+            .speaker-grid {
+                grid-template-columns: repeat(4, 1fr);
+            }
+            
+            /* Form Layout on Desktop */
+            #contact-form fieldset {
+                display: grid;
+                grid-template-columns: 1fr 1fr;
+                gap: 2rem;
+            }
+            
+            .form-group:nth-child(5), .form-group:nth-child(6), .submit-btn { 
+                grid-column: 1 / -1;
+            }
+            
+            /* Footer Layout on Desktop */
+            .footer-grid {
+                grid-template-columns: 2fr 1fr 1.5fr;
+                text-align: left;
+            }
+            
+            .footer-legal {
+                grid-column: 1 / -1;
+                text-align: left;
+            }
+            
+            .footer-contact {
+                text-align: right;
+            }
+            
+            .footer-contact h4::after {
+                left: unset;
+                right: 0;
+            }
+            
+            .social-icons {
+                text-align: right;
+            }
+            
+            .callout-quote {
+                font-size: 2.2rem;
+            }
+        }
+    </style>
+
+    <!-- GSAP ScrollTrigger worm animation -->
+    <script>
+    // Wait for GSAP to load
+    window.addEventListener('DOMContentLoaded', () => {
+        if (typeof gsap !== 'undefined' && typeof ScrollTrigger !== 'undefined') {
+            gsap.registerPlugin(ScrollTrigger);
+            
+            // Create timeline with ScrollTrigger
+            const tl = gsap.timeline({
+                scrollTrigger: {
+                    scrub: 1,
+                    trigger: ".scroll-trigger-ready__worm-wrap",
+                    start: "top 90%",
+                    end: "bottom 30%",
+                    markers: false // Set to true for debugging
+                }
+            });
+            
+            // Animate worm path drawing
+            tl.to(".worm-path", {
+                strokeDashoffset: 0,
+                duration: 1,
+                ease: "power2.inOut"
+            })
+            // Animate worm head appearing and moving
+            .to(".worm-head", {
+                opacity: 1,
+                cx: 150,
+                duration: 1,
+                ease: "power2.inOut"
+            }, 0)
+            // Rotate and scale the whole SVG
+            .to(".worm-svg", {
+                rotation: 360,
+                scale: 1.2,
+                duration: 1,
+                ease: "power2.inOut"
+            }, 0);
+        }
+    });
+    </script>
+</body>
+</html>
+
